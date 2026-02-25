@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8010:8000"
+    environment:
+      - BINANCE_SYMBOLS_LIMIT=200
+      - TIMEFRAME=15m
+      - RANGE_BARS=48
+      - MIN_ATR_PCT=0.8
+      - MIN_QUOTE_VOLUME_USD=20000000
+      - TOP_N=25
+      - CACHE_TTL_SECONDS=60
+      - REFRESH_EVERY_SECONDS=60
